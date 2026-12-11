@@ -1,0 +1,389 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: WP Tube 2.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2012-11-15 18:11+0100\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Poedit-KeywordsList: _e;__\n"
+"X-Poedit-Basepath: .\n"
+"X-Generator: Poedit 1.5.4\n"
+"X-Poedit-SearchPath-0: .\n"
+
+#: 404.php:8
+msgid "Error 404"
+msgstr "Gabim 404"
+
+#: 404.php:10
+msgid "The page you were looking for does not exist here."
+msgstr "Faqja qe ju kerkuat nuk egziston ketu."
+
+#: 404.php:13 search.php:127
+msgid "Suggestions:"
+msgstr "Sugjerime:"
+
+#: 404.php:16
+msgid "Check the spelling of the address you typed."
+msgstr "Shikoni per gabime ne adresen qe kerkuat."
+
+#: 404.php:19
+msgid "Try links on the sidebar."
+msgstr "Provoni linqet tjera ne faqe."
+
+#: 404.php:22
+msgid "If you are still having problems, please contact our webmaster."
+msgstr "Nese ende keni probleme, kontaktoni administratorin e faqes."
+
+#: archive.php:75 index.php:47 search.php:48
+msgid "Switch View"
+msgstr "Ndero Pamjen"
+
+#: archive.php:81
+msgid "Sort by"
+msgstr "Sorto sipas"
+
+#: archive.php:85 index.php:57 index.php:77 search.php:58
+msgid "Most Commented"
+msgstr "Komenteve"
+
+#: archive.php:88 index.php:60 index.php:80 search.php:61
+msgid "Most Liked"
+msgstr "Pelqimeve"
+
+#: archive.php:91 index.php:63 index.php:83 search.php:64
+msgid "Most Viewed"
+msgstr "Shikushmerise"
+
+#: archive.php:94 index.php:66 index.php:86 search.php:67
+msgid "Newest First"
+msgstr "Te Rejat"
+
+#: archive.php:97 index.php:69 index.php:89 search.php:70
+msgid "Oldest First"
+msgstr "Te Vjetrat"
+
+#: archive.php:105 single-nonvideo.php:26 single-videos.php:73
+msgid "Category: "
+msgstr "Kategoria:"
+
+#: archive.php:108 archive.php:111
+msgid "Archive: "
+msgstr "Arikivi:"
+
+#: archive.php:114
+msgid "Tag: "
+msgstr "Fjale kyqe:"
+
+#: archive.php:119 search.php:82
+msgid "- Most Commented"
+msgstr "-Komenteve"
+
+#: archive.php:122 search.php:85
+msgid "- Most Liked"
+msgstr "-Komenteve"
+
+#: archive.php:125 search.php:88
+msgid "- Most Viewed"
+msgstr "-Pelqimeve"
+
+#: archive.php:128 search.php:91
+msgid "- Newest First"
+msgstr "-Te Rejat"
+
+#: archive.php:131 search.php:94
+msgid "- Oldest First"
+msgstr "- Te Vjetrat"
+
+#: archive.php:158
+msgid "Nothing found"
+msgstr "Asgje nuk u gjet"
+
+#: archive.php:161
+msgid ""
+"Apologies, but no results were found for the requested archive. Perhaps "
+"searching will help find a related post."
+msgstr ""
+"Kerkojme ndjese, po nuk pate rezultate per kerimin tuaj ne arikve. Perdor "
+"kerkimin ne faqe per me shume rezultate."
+
+#: comments.php:7
+msgid ""
+"This post is password protected. Enter the password to view any comments."
+msgstr ""
+"Ky postim eshte me fjalekalim. Shkruaj fjalekalimin te shikoni komentet."
+
+#: comments.php:41
+msgid "&larr; Older Comments"
+msgstr "&larr; Komentet e Vjetra"
+
+#: comments.php:44
+msgid "Newer Comments &rarr;"
+msgstr "Komentet e Reja &rarr;"
+
+#: comments.php:55
+msgid "Comments are closed."
+msgstr "Komentet e mbyllura."
+
+#: comments.php:66
+msgid "Name"
+msgstr "Emri"
+
+#: comments.php:67
+msgid "Email"
+msgstr "E-mailli"
+
+#: comments.php:68
+msgid "Url"
+msgstr "Web Faqja"
+
+#: comments.php:70 comments.php:80
+msgid "Comment"
+msgstr "Komenti"
+
+#: comments.php:71
+#, php-format
+msgid "You must be <a href=\"%s\">logged in</a> to post a comment."
+msgstr "Duhet te jeni <a href=\"%s\">i Kycur</a> te postoni koment."
+
+#: comments.php:72
+#, php-format
+msgid ""
+"Logged in as <a href=\"%1$s\">%2$s</a>. <a href=\"%3$s\" title=\"Log out of "
+"this account\">Log out?</a>"
+msgstr ""
+"I kycyr si <a href=\"%1$s\">%2$s</a>. <a href=\"%3$s\" title=\"Dil nga kjo "
+"llogari\">Largohu?</a>"
+
+#: comments.php:77
+msgid "Leave a Comment"
+msgstr "Shkruaj Koment"
+
+#: comments.php:78
+#, php-format
+msgid "Leave Reply %s"
+msgstr "Pergjigju %s"
+
+#: comments.php:79
+msgid "Cancel reply"
+msgstr "Anulo pergjigjen"
+
+#: fullwidthpage.php:18 page.php:11 single-videos.php:87
+msgid "Continue Reading..."
+msgstr "Vazhdo..."
+
+#: header.php:26
+#, php-format
+msgid "Page %s"
+msgstr "Faqe %s"
+
+#: header.php:69 includes/plugins/wp_tube2_widgets.php:24
+msgid "Type here and hit enter ..."
+msgstr "Shkruaj dhe shtyp enter..."
+
+#: index.php:53 search.php:54
+msgid "Sort by  "
+msgstr "Sorto"
+
+#: post-other.php:22 post-video.php:22
+msgid "Continue &raquo;"
+msgstr "Vazhdo &raquo;"
+
+#: post-other.php:34 post-video.php:39
+#: includes/plugins/like_dislike_plugin.php:229
+#: includes/plugins/post_views.php:103
+#: includes/plugins/wp_tube2_widgets.php:68
+msgid "No Comments"
+msgstr "Ska Komente"
+
+#: post-other.php:34 post-video.php:39
+#: includes/plugins/like_dislike_plugin.php:229
+#: includes/plugins/post_views.php:103
+#: includes/plugins/wp_tube2_widgets.php:68
+msgid "1 Comment"
+msgstr "1 Koment"
+
+#: post-other.php:34 post-video.php:39
+#: includes/plugins/like_dislike_plugin.php:229
+#: includes/plugins/post_views.php:103
+#: includes/plugins/wp_tube2_widgets.php:68
+msgid "% Comments"
+msgstr "% Komente"
+
+#: report_popup.php:7
+#, php-format
+msgid "Report '%s' to administrator"
+msgstr "Raporto %s' te administratori"
+
+#: report_popup.php:24
+msgid "Reporting Broken Video:"
+msgstr "Raporto Videon e bllokuar:"
+
+#: report_popup.php:31
+msgid ""
+"Before you report, please make sure that the video doesn't work and whether "
+"the problem is with you."
+msgstr ""
+"Para se te raportosh, ju lutemi qe te verifikoni se vidoja me te vertet nuk "
+"hapet."
+
+#: report_popup.php:34
+msgid ""
+"Note that false broken video reports take time away from fixing the real "
+"broken videos!"
+msgstr "Video e raportuara gabimisht nuk na ndihmojne por e ngadalsojne punen!"
+
+#: report_popup.php:37
+msgid "P.S.: Thank you for helping"
+msgstr "Falemnderi qe na ndihmoni"
+
+#: report_popup.php:39
+msgid "to stay online!."
+msgstr "ti kemi te gjitha videot ne rregull!."
+
+#: report_popup.php:45
+msgid "Report"
+msgstr "Raporto"
+
+#: report_popup.php:47
+msgid "Cancel"
+msgstr "Anulo"
+
+#: search.php:79
+msgid "in search for &lsquo;"
+msgstr "ne kerkim per &lsquo;"
+
+#: search.php:79
+msgid "&rsquo;"
+msgstr "&rsquo;"
+
+#: search.php:121
+msgid "Your search"
+msgstr "Kerkimi juaj"
+
+#: search.php:123
+msgid "did not match any documents."
+msgstr "nuk gjeti asnje video."
+
+#: search.php:131
+msgid "Make sure all words are spelled correctly."
+msgstr "Bindu se te gjitha fjalet jane te shkruara mire."
+
+#: search.php:134
+msgid "Try different keywords."
+msgstr "Provo fjale tjera."
+
+#: search.php:137
+msgid "Try more general keywords."
+msgstr "Provo fjale me gjenerale"
+
+#: single-nonvideo.php:21 single-videos.php:62
+msgid "Published by"
+msgstr "Postoi"
+
+#: single-nonvideo.php:23 single-videos.php:64
+msgid "on"
+msgstr "me"
+
+#: single-videos.php:18
+msgid "Turn Cinema Mode On/Off"
+msgstr "Ndali/Dhezi Dritat"
+
+#: single-videos.php:34
+msgid "Share This Video"
+msgstr "Shperndaj kete Video"
+
+#: single-videos.php:35
+msgid "Share"
+msgstr "Shperndaj"
+
+#: single-videos.php:36
+msgid "Shuffle Random Video"
+msgstr "Video i Rastit"
+
+#: single-videos.php:38
+msgid "Report this Video"
+msgstr "Raporto Videon"
+
+#: single-videos.php:44
+msgid "Shortlink: "
+msgstr "Linku:"
+
+#: single-videos.php:67
+msgid "Title: "
+msgstr "Titulli:"
+
+#: single-videos.php:80
+msgid "Keywords: "
+msgstr "Fjale kyqe:"
+
+#: single-videos.php:92
+msgid "More from"
+msgstr "Me shume nga"
+
+#: xhtmlsitemap.php:20
+msgid "Monthly Archives"
+msgstr "Arkiva Mujore"
+
+#: xhtmlsitemap.php:26
+msgid "Pages"
+msgstr "Faqet"
+
+#: xhtmlsitemap.php:32
+msgid "Categories"
+msgstr "Kategorite"
+
+#: xhtmlsitemap.php:38
+msgid "The Latest 100 Videos"
+msgstr "100 Videot e fundit"
+
+#: includes/plugins/broken_videos.php:56
+msgid "Reports"
+msgstr "Raporte"
+
+#: includes/plugins/broken_videos.php:88
+msgid " by "
+msgstr "nga"
+
+#: includes/plugins/broken_videos.php:89
+msgid " from ip "
+msgstr "nga ip"
+
+#: includes/plugins/broken_videos.php:90
+msgid " on "
+msgstr "ne"
+
+#: includes/plugins/like_dislike_plugin.php:73
+msgid "I like this"
+msgstr "E pelqej"
+
+#: includes/plugins/like_dislike_plugin.php:83
+msgid "I dislike this"
+msgstr "Nuk e Pelqej"
+
+#: includes/plugins/related_posts_by_category.php:49
+msgid "No Related Videos Available"
+msgstr "Ska video te ngjashme"
+
+#: includes/plugins/wp_tube2_widgets.php:57
+msgid "Latest Videos"
+msgstr "Videot e fundit"
+
+#: includes/plugins/wp_tube2_widgets.php:85
+msgid "Top Five - Most Viewed"
+msgstr "Top 5 - Me te Shikuarat"
+
+#: includes/plugins/wp_tube2_widgets.php:97
+msgid "Top Five - Most Liked"
+msgstr "Top 5 - Me te pelqyerat"
+
+#: includes/plugins/wp_tube2_widgets.php:109
+msgid "Recent Comments"
+msgstr "Komentet e fundit"
+
+#: includes/plugins/wp_tube2_widgets.php:138
+msgid "said:"
+msgstr "tha:"

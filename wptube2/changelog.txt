@@ -1,0 +1,25 @@
+*** WP Tube Platinum Changelog ***
+
+
+     __      __  ____        ______         __                      ___     
+    /\ \  __/\ \/\  _`\     /\__  _\       /\ \                   /'___`\   
+    \ \ \/\ \ \ \ \ \L\ \   \/_/\ \/ __  __\ \ \____     __      /\_\ /\ \  
+     \ \ \ \ \ \ \ \ ,__/      \ \ \/\ \/\ \\ \ '__`\  /'__`\    \/_/// /__ 
+      \ \ \_/ \_\ \ \ \/        \ \ \ \ \_\ \\ \ \L\ \/\  __/       // /_\ \
+       \ `\___x___/\ \_\         \ \_\ \____/ \ \_,__/\ \____\     /\______/
+        '\/__//__/  \/_/          \/_/\/___/   \/___/  \/____/     \/_____/ 
+                                                                            
+                                                                            
+
+2013.01.07 - version 2.0.1
+	* changed atuo adding video thumb from custom field to featured image
+	* fixed bug causing error on theme deactivation
+	* moved/changed video_images folder into uploads wpt2_video_thumbs
+	* remove nice_search plugin causing problem with symbols 
+	* updated theme options for wp 3.5
+	* added Tinymce button for oEmbed - Video Link
+	* added urldecode for post_slug generator
+	* fixed footer menu to show with user chose menu name
+	* facebook opengraph fix for description
+2012.11.14 - version 2.0
+	* First release!

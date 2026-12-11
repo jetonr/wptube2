@@ -1,0 +1,16 @@
+#shuffle_button, #share_button, #broken_video_link, {margin-left:5px; zoom:1; *display: inline; _height: 30px;}
+span#ul_lcont, span#ul_dcont  {zoom:1; display: inline;}
+#like_dislike_container {margin-top:0;}
+#content ul.display li .paneleft { margin-top:0; margin-left:0; position:relative; zoom:1}
+#content ul.display li .window { overflow:hidden; list-style-position:outside}
+#content {margin-top:0px}
+.wptube-tabs-list-container {display:inline;}
+#search_img_header { vertical-align:auto}
+#header-nav a span.sf-sub-indicator {float:none;}
+.searchtext, #s {background-color:white; border:1px solid #b1b4b6;}
+.widget ul li {padding-left:0px;}
+#header-nav a span.sf-sub-indicator {display:none;}
+#banner{float:right; margin:0px 5px 0px auto; text-align:left; width:auto;}
+#header{float:left; height:auto; margin:15px auto 0px 20px; text-align:left; width:auto;}
+#headerwrap{height:90px; margin:0px auto; width:940px; position:relative}
+#postheader {width:545px;}

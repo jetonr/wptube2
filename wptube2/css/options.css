@@ -1,0 +1,79 @@
+/**********************
+   Body Options
+**********************/
+body { 
+background-color:#EBEBEB; 
+background-image:url('http://localhost/dev2/wp-content/themes/wptube2/images/bg.png');
+background-repeat:repeat;
+background-position:left top;
+background-attachment:scroll;
+color:#333333; 
+}
+a {color:#164574}
+a:hover {color:#CC0000}
+h1, h2, h3, h4, h5, h6 {color:#333333}
+/**********************
+  Navigation Options
+**********************/
+.navigation { border:1px solid #B1B4B6; 
+filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#FFFFFF',endColorstr='#CDCBCB'); /* IE6 &IE7 */
+-ms-filter:"progid:DXImageTransform.Microsoft.gradient(startColorstr='#FFFFFF',endColorstr='#CDCBCB')"; /* IE8+*/
+background-image:-ms-linear-gradient(top,#FFFFFF,#CDCBCB); 
+background-image:-moz-linear-gradient(top,#FFFFFF,#CDCBCB); 
+background-image:-o-linear-gradient(top,#FFFFFF,#CDCBCB); 
+background-image:-webkit-gradient(linear,left top,left bottom,from(#FFFFFF),to(#CDCBCB)); 
+background-image:-webkit-linear-gradient(top,#FFFFFF,#CDCBCB); 
+background-image:linear-gradient(top,#FFFFFF,#CDCBCB)
+}
+#header-nav ul li a, .navigation input, .navigation textarea, .navigation select {color:#666666;}
+#header-nav ul ul {background:#EBEBEB;}
+#header-nav ul li >a:hover, 
+#header-nav .current_page_parent >a, 
+#header-nav .current-menu-item >a, 
+#header-nav .current_page_item >a, 
+#header-nav .current-cat >a{color:#333333;}
+#header-nav ul >li a:active, 
+#header-nav ul >li.current_page_parent >a, 
+#header-nav ul >li.current-menu-item >a, 
+#header-nav ul >li.current_page_item >a, 
+#header-nav ul >li.current-cat >a{color:#333333;}
+#header-nav div >ul >li >a, #header-nav div >ul >li >a:active {border-right:1px solid #B1B4B6;}
+#header-nav ul ul {border:1px solid #B1B4B6;}
+#header-nav ul ul li a{ border-bottom:1px solid #B1B4B6;}
+/**********************
+  Slider Colors
+**********************/
+.stepcarousel {background-color:#666666 }
+img.stepright, img.stepleft {border:1px solid #B1B4B6;}
+img.stepleft, img.stepright {background-color:#CDCBCB;}
+img.stepleft:hover, img.stepright:hover {background-color:#EBEBEB;}
+
+
+/**********************
+  Theme Gradient colors  
+  Theme Container Background colors
+  Theme Content Background color
+**********************/
+.postb_bottom, .thumb_view, #footer, .widget, .tab_container, ul.tabs li:hover, ul.tabs li.active, .sortby_container , .wp-caption, #report_poup, #sortbybox .submenu li a:hover, #postheader, .postext img, #respond, .comment-body{background-color:#EBEBEB}
+ul.tabs li:hover, ul.tabs li.active {border-bottom:1px solid #EBEBEB}
+
+#mainbody {background:#FFFFFF;}
+
+.main_gradient,.stepcarousel .panel, .paneleft_nonvideo {
+filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#FFFFFF',endColorstr='#CDCBCB'); /* IE6 &IE7 */
+-ms-filter:"progid:DXImageTransform.Microsoft.gradient(startColorstr='#FFFFFF',endColorstr='#CDCBCB')"; /* IE8+*/
+background-image:-ms-linear-gradient(top,#FFFFFF 0%,#CDCBCB 100%); 
+background-image:-moz-linear-gradient(top,#FFFFFF,#CDCBCB); 
+background-image:-o-linear-gradient(top,#FFFFFF,#CDCBCB); 
+background-image:-webkit-gradient(linear,left bottom,left top,from(#FFFFFF),to(#CDCBCB)); background-image:-webkit-linear-gradient(top,#FFFFFF,#CDCBCB); 
+background-image:linear-gradient(top,#FFFFFF,#CDCBCB);
+}
+/**********************
+   Sidebar Options 
+**********************/
+#sidebar{float:right; margin:10px 15px 10px 10px; }
+
+/************************
+   Custom CSS
+************************/
+body{}
